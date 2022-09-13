@@ -124,6 +124,9 @@
 \let\xpar=\wideparen        %弧AB的简写
 \let\xhat=\widehat          %尖AB的简写 \hat只能得到单个符号的尖
 
+%引入数学花体mathscr
+\RequirePackage{mathrsfs}
+
 %引入多项式长除
 \RequirePackage{polynom}
 
@@ -139,7 +142,7 @@
 
 %引入无机化学的命令
 \RequirePackage{mhchem}
-\newcommand{\xce}[1]{ \ce{#1}}      %使用\xce{}可以在化学式和前序中文间添加空格
+\newcommand{\xce}[1]{\hspace{0.3em}\ce{#1}}      %使用\xce{}可以在化学式和前序中文间添加空格
 
 %引入彩色文本盒的环境
 \RequirePackage{tcolorbox}

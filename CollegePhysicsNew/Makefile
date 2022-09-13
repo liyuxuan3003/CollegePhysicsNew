@@ -10,13 +10,7 @@ OUTPUT:=${BUILD_DIR}/${PROJECT}.pdf
 FLAGS:=-xelatex -synctex=1 -interaction=nonstopmode -file-line-error -output-directory=${BUILD_DIR}
 
 TEXS:=\
-	lib/LaTeXHead.tex \
-	lib/ExtensionTable.tex\
-	lib/ExtensionFigure.tex\
-	lib/ExtensionMathSymb.tex\
-	lib/ExtensionMathEnv.tex\
-	local/LocalPackage.tex \
-	local/LocalCommand.tex	${PROJECT}.tex \
+	${PROJECT}.tex \
 	Chapter01.tex
 
 default: ${BUILD_DIR} ${OUTPUT}
