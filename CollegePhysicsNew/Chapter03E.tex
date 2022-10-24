@@ -42,7 +42,7 @@
 \subsection{单缝夫琅禾费衍射}
 本小节我们来研究单缝的夫琅禾费衍射，首先我们不加证明的给出单缝衍射的光强分布函数。
 \begin{BoxFormula}[单缝衍射的光强]
-    单缝衍射在光屏角度相对单缝$\phi$处产生的光强为
+    单缝衍射在光屏角度相对中心$\phi$处产生的光强为
     \begin{Equation}&[]
         I=I_0\qty(\frac{\sin\alpha}{\alpha})^2
     \end{Equation}
@@ -64,7 +64,7 @@
 现在让我们来看，如何运用我们知识体系范围内的方法，半定量的解释上述结果。
 
 \begin{BoxFormula}[单缝衍射的暗纹分布]
-    单缝衍射的暗纹分布如下，其中$\phi$为相对单缝的角度
+    单缝衍射的暗纹分布如下，其中$\phi$为相对中心的角度
     \begin{Equation}&[]
         \phi=\pm(2m)\frac{\lambda}{2a}\qquad m\in\Z^{+}
     \end{Equation}
@@ -122,7 +122,7 @@
 \end{itemize}
 这里将次级明纹分布的定量结论列举如下，可以看出，半波长的奇数倍是相当好的近似。
 \begin{BoxFormula}[单缝衍射的明纹分布]
-    单缝衍射的次级明纹分布如下，其中$\phi$为相对单缝的角度
+    单缝衍射的次级明纹分布如下，其中$\phi$为相对中心的角度
     \begin{Equation}
         \phi=\pm(2m+1)\frac{\lambda}{2a}\qquad m=0.93,1.96,2.97,\cdots
     \end{Equation}
@@ -139,7 +139,7 @@
 
 然而，艾里斑的光强分布并不只是单缝衍射的光强分布在半径上的重复，艾里斑的光强分布函数是完全不同的，其中还会涉及到特殊函数论种的一阶贝塞尔函数$\mathrm{J}_1(x)$，陈列如下。
 \begin{BoxFormula}[圆孔衍射的光强]
-    圆孔衍射在光屏相对圆孔$\phi$处产生的光强为
+    圆孔衍射在光屏相对中心$\phi$处产生的光强为
     \begin{Equation}
         I=I_0\qty(\frac{2\mathrm{J}_1(\alpha)}{\alpha})^2
     \end{Equation}
@@ -159,20 +159,20 @@
     \begin{Equation}
         \delt\phi_0=1.22\frac{2\lambda}{a}
     \end{Equation}
-    其中，$a$为圆孔半径，$\lambda$为光的波长。
+    其中，$a$为圆孔直径，$\lambda$为光的波长。
 \end{BoxFormula}
 
 这里还有一个比较重要的问题是光学仪器的分辨本领，我们知道，许多光学仪器都可以视为圆孔，例如相机镜头或显微镜，由于衍射效应，当两个物点发出的平行光线通过透镜时，其在透镜的焦平面上形成的是两个艾里斑，而不是两个清晰的像点，这样导致的结果就是如果物点距离太近，两者衍射所形成的艾里斑将融为一体，此时，两者也就无法被光学仪器分辨了。\goodbreak
 
 \begin{Table}[圆孔衍射和单缝衍射的光强分布函数]{|c|}
 <圆孔衍射\\ \hlinelig>
-\xcell<c>[1.5ex][0.0ex]{\includegraphics[scale=0.8]{image/Chapter03MMA_01.pdf}\hspace*{0.3cm}}\\
+\xcell<c>[1.5ex][0.0ex]{\includegraphics[scale=0.7]{image/Chapter03MMA_01.pdf}\hspace*{0.3cm}}\\
 \hlinemid
 单缝衍射\\ \hlinelig
-\xcell<c>[1.5ex][0.0ex]{\includegraphics[scale=0.8]{image/Chapter03MMA_02.pdf}\hspace*{0.3cm}}\\
+\xcell<c>[1.5ex][0.0ex]{\includegraphics[scale=0.7]{image/Chapter03MMA_02.pdf}\hspace*{0.3cm}}\\
 \end{Table}
 
-那么，光学仪器的\uwave{最小分辨角}应该如何计算呢？我们有\uwave{瑞利判据}指出，如果一个艾里斑的中心恰好与另一个艾里斑的第一暗环的中心相互重合，此时恰能分辨两个艾里斑。很显然，这里的最小分辨角就是艾里斑\footnote{前面的解释有些不严密，艾里斑指的其实并非是整个圆孔衍射图案，艾里斑就是其中的中央亮斑。}的半角宽$\delt\phi_0/2$，即第一暗环的半径（对应的角），我们记作$\fdd\theta$
+那么，光学仪器的\uwave{最小分辨角}应该如何计算呢？我们有\uwave{瑞利判据}指出，如果一个艾里斑的中心恰好与另一个艾里斑的第一暗环的中心相互重合，此时恰能分辨两个艾里斑。很显然，这里的最小分辨角就是艾里斑\footnote{前面的解释有些不严密，艾里斑指的其实并非是整个圆孔衍射图案，艾里斑是特指其中的中央亮斑。}的半角宽$\delt\phi_0/2$，即第一暗环的半径（对应的角），我们记作$\fdd\theta$
 \begin{Equation}
     \fdd\theta=1.22\frac{\lambda}{a}
 \end{Equation}
